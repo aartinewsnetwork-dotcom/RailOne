@@ -9,7 +9,6 @@ import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
-import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
@@ -25,6 +24,7 @@ class MainActivity : ComponentActivity() {
     }
 }
 
+@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun RailOneApp() {
     var selectedTab by remember { mutableIntStateOf(0) }
@@ -95,9 +95,7 @@ fun HomeScreen(
     )
 
     Spacer(Modifier.height(8.dp))
-
     Text("आपकी रेल यात्रा का साथी")
-
     Spacer(Modifier.height(20.dp))
 
     Card(Modifier.fillMaxWidth()) {
