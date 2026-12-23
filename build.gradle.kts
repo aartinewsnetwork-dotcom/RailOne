@@ -3,9 +3,11 @@ plugins {
     id("org.jetbrains.kotlin.android")
     id("org.jetbrains.kotlin.plugin.compose")
 }
+
 android {
     namespace = "com.railone.app"
     compileSdk = 35
+
     defaultConfig {
         applicationId = "com.railone.app"
         minSdk = 23
@@ -14,6 +16,7 @@ android {
         versionName = "1.0"
     }
 }
+
 dependencies {
     implementation("androidx.core:core-ktx:1.15.0")
     implementation("androidx.activity:activity-compose:1.10.0")
